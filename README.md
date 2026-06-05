@@ -1,4 +1,4 @@
-# 🎵 RustTune
+﻿# ðŸŽµ RustTune
 
 A minimal yet feature-rich audio player built with Rust + egui + rodio
 
@@ -6,25 +6,25 @@ A minimal yet feature-rich audio player built with Rust + egui + rodio
 ![License](https://img.shields.io/badge/License-MIT-blue?style=for-the-badge)
 ![Build Status](https://img.shields.io/badge/Build-Passing-green?style=for-the-badge)
 
-## 📷 Screenshots
+## ðŸ“· Screenshots
 
 ![RustTune Interface](screenshots/img.png)
 
 *RustTune in action - showing the clean dark UI with centered control buttons, volume slider, and progress tracking*
 
-## ✨ Features
+## âœ¨ Features
 
-- **🎶 Audio Playback** - Supports MP3 and WAV files
-- **⏯️ Play/Pause Control** - Start and stop playback with ease
-- **🔄 Replay Function** - Restart songs from the beginning
-- **🗑️ Reset Option** - Clear current song and start fresh
-- **🔊 Volume Control** - Adjustable volume slider (0-100%)
-- **📊 Progress Tracking** - Real-time progress display with mm:ss format
-- **🎯 Seeking** - Click and drag progress bar for instant seeking
-- **🕐 Accurate Timing** - Songs stop exactly at their duration
-- **🎨 Clean Dark UI** - Modern, centered interface design
+- **ðŸŽ¶ Audio Playback** - Supports MP3 and WAV files
+- **â¯ï¸ Play/Pause Control** - Start and stop playback with ease
+- **ðŸ”„ Replay Function** - Restart songs from the beginning
+- **ðŸ—‘ï¸ Reset Option** - Clear current song and start fresh
+- **ðŸ”Š Volume Control** - Adjustable volume slider (0-100%)
+- **ðŸ“Š Progress Tracking** - Real-time progress display with mm:ss format
+- **ðŸŽ¯ Seeking** - Click and drag progress bar for instant seeking
+- **ðŸ• Accurate Timing** - Songs stop exactly at their duration
+- **ðŸŽ¨ Clean Dark UI** - Modern, centered interface design
 
-## 🚀 Quick Start
+## ðŸš€ Quick Start
 
 ### Prerequisites
 
@@ -46,14 +46,14 @@ cargo run
 
 ### Usage
 
-1. **Load Audio**: Click "📂 Load Audio File" and select an MP3 or WAV file
-2. **Play/Pause**: Use the "▶️ Play" / "⏸ Pause" button to control playback  
-3. **Replay**: Click "🔄 Replay" to restart the current song from the beginning
-4. **Reset**: Click "🗑️ Reset" to clear the current song and return to file selection
+1. **Load Audio**: Click "ðŸ“‚ Load Audio File" and select an MP3 or WAV file
+2. **Play/Pause**: Use the "â–¶ï¸ Play" / "â¸ Pause" button to control playback  
+3. **Replay**: Click "ðŸ”„ Replay" to restart the current song from the beginning
+4. **Reset**: Click "ðŸ—‘ï¸ Reset" to clear the current song and return to file selection
 5. **Volume**: Adjust the volume slider to your preferred level
 6. **Seek**: Drag the progress bar to jump to any position in the song
 
-## 🛠️ Technical Details
+## ðŸ› ï¸ Technical Details
 
 ### Built With
 
@@ -71,26 +71,26 @@ cargo run
 
 ### Key Improvements
 
-✅ **Fixed Progress Bar Issues** - Accurate timing without overflow  
-✅ **Instant Seeking** - Responsive progress bar dragging  
-✅ **Proper Song Endings** - Songs stop exactly at their duration  
-✅ **Centered UI Layout** - Professional button alignment  
-✅ **Clean Code** - Optimized comments and removed compiler warnings  
-✅ **Fast Audio Loading** - Efficient file handling and stream management  
+âœ… **Fixed Progress Bar Issues** - Accurate timing without overflow  
+âœ… **Instant Seeking** - Responsive progress bar dragging  
+âœ… **Proper Song Endings** - Songs stop exactly at their duration  
+âœ… **Centered UI Layout** - Professional button alignment  
+âœ… **Clean Code** - Optimized comments and removed compiler warnings  
+âœ… **Fast Audio Loading** - Efficient file handling and stream management  
 
-## 📁 Project Structure
+## ðŸ“ Project Structure
 
 ```
 rusttune/
-├── src/
-│   ├── main.rs      # Application entry point
-│   └── player.rs    # Audio player implementation
-├── Cargo.toml       # Project dependencies
-├── Cargo.lock       # Dependency lock file
-└── README.md        # Project documentation
+â”œâ”€â”€ src/
+â”‚   â”œâ”€â”€ main.rs      # Application entry point
+â”‚   â””â”€â”€ player.rs    # Audio player implementation
+â”œâ”€â”€ Cargo.toml       # Project dependencies
+â”œâ”€â”€ Cargo.lock       # Dependency lock file
+â””â”€â”€ README.md        # Project documentation
 ```
 
-## 🔧 Development
+## ðŸ”§ Development
 
 ### Building from Source
 
@@ -114,12 +114,12 @@ rodio = "0.17"     # Audio playback
 rfd = "0.14"       # File dialogs
 ```
 
-## 🐛 Known Issues
+## ðŸ› Known Issues
 
 - **ALSA Warnings**: You may see `ALSA lib pcm.c` warnings on Linux - these are harmless and don't affect functionality
 - **File Format Support**: Currently supports MP3 and WAV files only
 
-## 🤝 Contributing
+## ðŸ¤ Contributing
 
 Contributions are welcome! Please feel free to submit a Pull Request.
 
@@ -131,11 +131,11 @@ Contributions are welcome! Please feel free to submit a Pull Request.
 - [ ] Create shuffle and repeat modes
 - [ ] Add equalizer controls
 
-## 📄 License
+## ðŸ“„ License
 
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
-## 🙏 Acknowledgments
+## ðŸ™ Acknowledgments
 
 - Thanks to the Rust community for excellent audio libraries
 - Built with love using modern Rust practices
@@ -143,4 +143,6 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ---
 
-**Made with 🦀 Rust** | **Enjoy your music with RustTune!** 🎵
+**Made with ðŸ¦€ Rust** | **Enjoy your music with RustTune!** ðŸŽµ
+
+
